@@ -1,3 +1,6 @@
+> [!WARNING]
+> このリポジトリはアーカイブされました。後継の [confplot](https://github.com/utility-tools-297/confplot) に移行しています。
+
 # import matplotlib.pyplot as plt
 # import matplotlib.dates as mdates
 # import pandas as pd
